@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MVP — Triagem de chamados</title>
+</head>
+<body>
+  <main>
+    <h1>Triagem de chamados</h1>
+    <form id="form">
+      <label>Descrição <input type="text" id="texto" required placeholder="ex.: senha expirada, urgente"></label>
+      <button type="submit">Enviar chamado</button>
+    </form>
+    <p id="msg" aria-live="polite"></p>
+    <h2>Chamados</h2>
+    <ul id="lista"></ul>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
